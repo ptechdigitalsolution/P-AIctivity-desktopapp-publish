@@ -1,3 +1,3 @@
-# P-AIctivity Demo Builder
+# P-AItivity Demo Builder
 
 Unduh installer di Releases.
